@@ -8,6 +8,11 @@ const entry =
   "I die every night at 9:47 because that's when you start the movie, " +
   'and frankly, after six years of your buffering, I wanted you to feel it too.';
 
+// Draft notes: routers usually die vaguely at night, so naming
+// 9:47 makes the confession feel observed rather than invented.
+// Six years of buffering gives the router a motive, and wanting
+// the owner to feel it turns a technical failure into a small,
+// deliberate act of revenge.
 // Gate cap for this bounty: 280 characters.
 const cap = 280;
 if ([...entry].length > cap) {
