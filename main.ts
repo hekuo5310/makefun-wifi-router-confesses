@@ -2,6 +2,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
+// Revised: the exact minute (9:47) sells the grudge.
 // One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = "I die every night at 9:47 because that's when you start the movie, and frankly, after six years of your buffering, I wanted you to feel it too.";
